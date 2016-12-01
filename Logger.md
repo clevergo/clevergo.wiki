@@ -1,5 +1,3 @@
-# Logger
-
 Gem defines a [Logger](https://godoc.org/github.com/go-gem/gem#Logger) interface, so it is easy to custom logger.
 
 AFAIK, the following logging packages are compatible with Gem:
