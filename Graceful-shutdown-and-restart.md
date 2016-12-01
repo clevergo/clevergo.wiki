@@ -1,5 +1,3 @@
-# Graceful shutdown and restart
-
 Graceful shutdown and restart is a very useful feature, it allow you to upgrade server or configuration,  and at the same time,
 the old server wont be shutdown until all of in-process connections have been finished or reached timeout error.
 
@@ -42,7 +40,7 @@ Hello world.
 2. Secondly, send a `Restart` signal to the server process `29472`.
 
 ```
-kill -HUP 2472
+kill -HUP 29472
 ```
 
 and you will received the following messages:
