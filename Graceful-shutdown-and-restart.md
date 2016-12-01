@@ -1,3 +1,5 @@
+See also https://github.com/go-gem/examples/tree/master/graceful
+
 Graceful shutdown and restart is a very useful feature, it allow you to upgrade server or configuration,  and at the same time,
 the old server wont be shutdown until all of in-process connections have been finished or reached timeout error.
 
