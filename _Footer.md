@@ -4,22 +4,12 @@
 
 [Server](https://github.com/go-gem/gem/wiki/Server)
 
-[Context](https://github.com/go-gem/gem/wiki/Context)
+[Context](https://github.com/go-gem/gem/wiki/Context) - [example](https://github.com/go-gem/examples/tree/master/context)
 
-    - [Example](https://github.com/go-gem/examples/tree/master/context)
+[Logger](https://github.com/go-gem/gem/wiki/Logger) - [example](https://github.com/go-gem/examples/tree/master/logger)
 
-[Logger](https://github.com/go-gem/gem/wiki/Logger)
+[Router](https://github.com/go-gem/gem/wiki/Router) - [example](https://github.com/go-gem/examples/tree/master/router)
 
-    - [Example](https://github.com/go-gem/examples/tree/master/logger)
+[Middleware](https://github.com/go-gem/gem/wiki/Middleware) - [example](https://github.com/go-gem/examples/tree/master/middleware)
 
-[Router](https://github.com/go-gem/gem/wiki/Router)
-
-    - [Example](https://github.com/go-gem/examples/tree/master/router)
-
-[Middleware](https://github.com/go-gem/gem/wiki/Middleware)
-
-    - [Example](https://github.com/go-gem/examples/tree/master/middleware)
-
-[Graceful shutdown and restart](https://github.com/go-gem/gem/wiki/Graceful-shutdown-and-restart)
-
-    - [Example](https://github.com/go-gem/examples/tree/master/graceful)
+[Graceful shutdown and restart](https://github.com/go-gem/gem/wiki/Graceful-shutdown-and-restart) - [example](https://github.com/go-gem/examples/tree/master/graceful)
