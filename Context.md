@@ -4,6 +4,11 @@
 - [JSONP](https://godoc.org/github.com/go-gem/gem#Context.JSONP)
 - [HTML](https://godoc.org/github.com/go-gem/gem#Context.HTML)
 - [XML](https://godoc.org/github.com/go-gem/gem#Context.XML)
-- [IsAjax](https://godoc.org/github.com/go-gem/gem#Context.IsAjax)
-- [IsAjax](https://godoc.org/github.com/go-gem/gem#Context.IsAjax)
-- [Logger](https://godoc.org/github.com/go-gem/gem#Context.Logger)
+
+## [Logger](https://godoc.org/github.com/go-gem/gem#Context.Logger)
+
+[Context.Logger()](https://godoc.org/github.com/go-gem/gem#Context.Logger) returns the logger of server.
+
+See [Logger](https://godoc.org/github.com/go-gem/gem/wiki/Logger) for more details.
+
+We also provides an [exmaple](https://github.com/go-gem/examples/tree/master/context).
