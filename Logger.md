@@ -5,23 +5,23 @@ AFAIK, the following logging packages are compatible with Gem:
 - [gem log](https://github.com/go-gem/log) - a simple and leveled logging package, maintained by Gem.
 - [logrus](https://github.com/sirupsen/logrus) - structured, pluggable logging package.
 
-Run the logger's example:
+By default, [gem log](https://github.com/go-gem/log) is used as default logger.
 
+## Custom logger
+
+You can use the API named [Server.SetLogger](https://godoc.org/github.com/go-gem/gem#Server.SetLogger) to custom logger that you like, such as [logrus](https://github.com/sirupsen/logrus).
+
+For example:
 ```
-go run $GOPATH/src/github.com/go-gem/examples/logger/server.go
+// Create a server.
+srv := gem.New(":8080", func(ctx *gem.Context) {
+    ctx.Logger().Infoln("...")
+})
+
+// Create logrus's Logger instance.
+logger := logrus.New()
+// Set Logger
+srv.SetLogger(logger)
 ```
 
-And then navigate to [localhost:8080](http://localhost:8080):
-
-```
-Hello world.
-```
-
-Console output:
-
-```
-INFO[0002] 1                                            
-INFO[0002] 2                                            
-WARN[0002] 3                                            
-ERRO[0002] 4
-```
+We also provides an [example](https://github.com/go-gem/examples/tree/master/logger).
