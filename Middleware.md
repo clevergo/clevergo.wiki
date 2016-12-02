@@ -33,6 +33,18 @@ func (m *debugMiddleware) Handle(next gem.Handler) gem.Handler {
 } 
 ```
 
+## Share data between middlewares
+
+```
+// set shared data.
+ctx.SetUserValue("name", "foo")
+```
+
+```
+// get shared data.
+ctx.UserValue("name")
+```
+
 ## Example
 
 https://github.com/go-gem/examples/tree/master/router
