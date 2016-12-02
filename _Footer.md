@@ -10,6 +10,6 @@
 
 [Router](https://github.com/go-gem/gem/wiki/Router) - [example](https://github.com/go-gem/examples/tree/master/router)
 
-[Middleware](https://github.com/go-gem/gem/wiki/Middleware) - [example](https://github.com/go-gem/examples/tree/master/middleware)
+[Middleware](https://github.com/go-gem/gem/wiki/Middleware)
 
 [Graceful shutdown and restart](https://github.com/go-gem/gem/wiki/Graceful-shutdown-and-restart) - [example](https://github.com/go-gem/examples/tree/master/graceful)
