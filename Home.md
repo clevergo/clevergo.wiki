@@ -1,5 +1,7 @@
 Welcome to the gem wiki!
 
+We’re always looking for help, so if you would like to contribute, we’d love to have you!
+
 ## Install
 
 ```
