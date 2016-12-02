@@ -4,10 +4,20 @@ The router is optimized for high performance, it is very friendly to RESTful API
 
 ```
 router := gem.NewRouter()
+// Register GET request handler.
+// Similar APIs: POST, DELETE, PUT, HEAD etc.
 router.GET("/", func(ctx *gem.Context) {
     ctx.HTML(200, "Hello world.")
 })
 ```
+
+### Use middleware
+
+```
+router.Use(yourMiddleware)
+```
+
+See [Middleware](https://github.com/go-gem/gem/wiki/Middleware) for more details.
 
 ### Static files
 
