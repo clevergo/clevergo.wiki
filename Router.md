@@ -1,5 +1,7 @@
 The router is optimized for high performance, it is very friendly to RESTful APIs.
 
+The router's APIs is similar to [fasthttprouter](https://github.com/buaazp/fasthttprouter), you can skip the following contents, if you have experience with fasthttprouter.
+
 ## Usages
 
 ```
