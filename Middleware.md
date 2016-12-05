@@ -28,7 +28,7 @@ func (m *debugMiddleware) Handle(next gem.Handler) gem.Handler {
     		// print the request's method and path.
     		ctx.Logger().Printf("%s: %s\n", ctx.Method(), ctx.Path())
     
-                // do not forgot to invoke the next handler.
+                // do not forget to invoke the next handler.
     		next.Handle(ctx)
     })
 } 
