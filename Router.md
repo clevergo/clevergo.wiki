@@ -13,6 +13,31 @@ router.GET("/", func(ctx *gem.Context) {
 })
 ```
 
+### REST APIs
+
+Examples: https://github.com/go-gem/examples/tree/master/router
+
+```
+// REST APIs
+router.GET("/users", userList)
+router.GET("/users/:name", userInfo)
+router.POST("/users", userAdd)
+router.PUT("/users/:name", userUpdate)
+router.DELETE("/users/:name", userDelete)
+```
+
+### Parameter
+
+```
+router.GET("/list/:page", func(ctx *gem.Context) {
+    // get page number, string.
+    page := ctx.Param("page")
+    // returns page number with integer.
+    pageNum := ctx.ParamInt("page")
+    ...
+})
+```
+
 ### Use middleware
 
 ```
