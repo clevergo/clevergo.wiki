@@ -27,8 +27,8 @@ func (m *debugMiddleware) Handle(next gem.Handler) gem.Handler {
     return gem.HandlerFunc(func(ctx *gem.Context) {
     		// print the request's method and path.
     		ctx.Logger().Printf("%s: %s\n", ctx.Method(), ctx.Path())
-    
-                // do not forget to invoke the next handler.
+
+    		// do not forget to invoke the next handler.
     		next.Handle(ctx)
     })
 } 
@@ -46,9 +46,14 @@ ctx.SetUserValue("name", "foo")
 ctx.UserValue("name")
 ```
 
-## Example
+## Usages
 
-https://github.com/go-gem/examples/tree/master/router
+```
+router := gem.NewRouter()
+router.Use(&debugMiddleware{})
+```
+
+Please refer to https://github.com/go-gem/examples/tree/master/router.
 
 ## Built-in middlewares
 
