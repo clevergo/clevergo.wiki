@@ -11,8 +11,8 @@ go get github.com/go-gem/sessions
 ```
 import (
         "github.com/go-gem/gem"
-	"github.com/go-gem/gem/middleware"
-	"github.com/go-gem/sessions"
+        "github.com/go-gem/gem/middleware"
+        "github.com/go-gem/sessions"
 )
 ```
 
