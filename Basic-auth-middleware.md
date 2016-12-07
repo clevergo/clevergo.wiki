@@ -1,7 +1,7 @@
 [Basic auth middleware](https://godoc.org/github.com/go-gem/gem/middleware#BasicAuth) provides a HTTP basic authentication.
 
 - For valid credentials it calls the next handler.
-- For invalid credentials, it sends “401 - Unauthorized” response.
+- For invalid credentials, it sends `401 - Unauthorized` response.
 - For empty or invalid Authorization header, it sends `400 - Bad Request` response.
 
 ## Usage
@@ -21,13 +21,9 @@ func validator (username, password string) bool {
 }
 ```
 
-create a basic auth middleware
+create a basic auth middleware and register.
 ```
 m := middleware.NewBasicAuth(validator)
-```
-
-Register middleware
-```
 router := gem.NewRouter()
 router.Use(m)
 ```
