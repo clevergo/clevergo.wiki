@@ -1,6 +1,4 @@
-Welcome to the gem wiki!
-
-We’re always looking for help, so if you would like to contribute, we’d love to have you!
+Welcome to the Gem wiki!
 
 ## Install
 
@@ -8,8 +6,44 @@ We’re always looking for help, so if you would like to contribute, we’d love
 go get github.com/go-gem/gem
 ```
 
-## [Examples](https://github.com/go-gem/examples)
+## Quick Start
+
+```
+package main
+
+import (
+    "log"
+    
+    "github.com/go-gem/gem"
+)
+
+func main() {
+    router := gem.NewRouter()
+    router.GET("/", func(ctx *gem.Context) {
+        ctx.HTML(200, "Hello world.")
+    })
+
+	log.Fatal(gem.ListenAndServe(":8080", router.Handler()))
+}
+```
+
+## Examples
 
 ```
 go get github.com/go-gem/examples
 ```
+
+## Support Us
+
+- :star: the project.
+- Spread the word.
+- [Contribute](#contribute) to the project.
+
+
+## Contribute
+
+- [Report issues](https://github.com/go-gem/gem/issues/new)
+- Send PRs.
+- Improve/fix documentation.
+
+**We’re always looking for help, so if you would like to contribute, we’d love to have you!**
