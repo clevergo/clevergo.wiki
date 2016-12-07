@@ -14,17 +14,17 @@ import (
 	"github.com/go-gem/gem/middleware"
 	"github.com/go-gem/sessions"
 )
+```
 
-Create a sessions store
+Create a [sessions store](https://godoc.org/github.com/go-gem/sessions#Store), the usage of sessions package may be obtained in https://github.com/go-gem/sessions.
 
 ```
 store := sessions.NewCookieStore([]byte("something-very-secret"))
 ```
 
-In order to use session, we should register the sessions store and [Sessions middleware](https://github.com/go-gem/gem/wiki/Sessions-middleware).
+In order to use session, we should register the [sessions store](https://godoc.org/github.com/go-gem/sessions#Store) and [Sessions middleware](https://github.com/go-gem/gem/wiki/Sessions-middleware).
 
 ```
-
 m := middleware.NewSessions()
 
 router := gem.NewRouter()
@@ -41,7 +41,7 @@ log.Fatal(srv.ListenAndServe())
 And then, let's use session in the `handler`
 ```
 func handler(ctx *gem.Context) {
-        // session always is non-nil, even if an non-nil error was returned,
+	// session is always non-nil, even if an non-nil error was returned,
 	// you can ignore the error, but print the error would be useful for
 	// debugging.
 	session, err := ctx.SessionsStore().Get(ctx.RequestCtx, "_user")
@@ -50,17 +50,17 @@ func handler(ctx *gem.Context) {
 		ctx.Logger().Debugln(err)
 	}
 
-        // set data into session
-        session.Values["name"] = "foo"
+	// set data into session
+	session.Values["name"] = "foo"
 
-        // get data from session
-        var name string
-        if name,ok := session.Values["name"].(string); !ok {
-                name = "default name"
-        }
+	// get data from session
+	var name string
+	if name,ok := session.Values["name"].(string); !ok {
+		name = "default name"
+	}
 
-        // Note: you don't need to save session manually, because the sessions 
-        // middleware will save it automatically.
+	// Note: you don't need to save session manually, because the sessions 
+	// middleware will save it automatically.
 }
 ```
 
