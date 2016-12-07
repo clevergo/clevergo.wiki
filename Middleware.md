@@ -46,15 +46,24 @@ ctx.SetUserValue("name", "foo")
 ctx.UserValue("name")
 ```
 
-## Usages
+## Usage
 
 ```
+m := &debugMiddleware{}
 router := gem.NewRouter()
-router.Use(&debugMiddleware{})
+router.Use(m)
 ```
 
 Please refer to https://github.com/go-gem/examples/tree/master/router.
 
-## Built-in middlewares
+## Skipper
 
-Undetermined
+[Skipper](https://godoc.org/github.com/go-gem/gem/middleware#Skipper) defines a function to skip the middleware, most of middlewares contains `Skipper` member.
+
+Let's take a look at Skipper:
+
+```
+type Skipper func(ctx *gem.Context) bool
+```
+
+As shown in the literal, skip the middleware if `true` has been returned.
