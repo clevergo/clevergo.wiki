@@ -6,8 +6,8 @@ Import packages
 
 ```
 import (
+    "github.com/go-gem/gem"
     "github.com/go-gem/gem/bytes"
-    "github.com/go-gem/gem/gem"
     "github.com/go-gem/gem/middleware"
 )
 ```
