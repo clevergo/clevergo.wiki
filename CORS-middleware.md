@@ -1,1 +1,1 @@
-https://godoc.org/github.com/go-gem/gem/middleware#CSRF
+https://godoc.org/github.com/go-gem/gem/middleware#CORS
