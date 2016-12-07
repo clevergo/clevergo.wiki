@@ -18,6 +18,9 @@
 
 - [Static files](https://github.com/go-gem/gem/wiki/Router#static-files)
 
+#### [Sessions](https://github.com/go-gem/gem/wiki/Sessions)
+
+- [Sessions middleware](https://github.com/go-gem/gem/wiki/Sessions-middleware)
 
 #### [Middleware](https://github.com/go-gem/gem/wiki/Middleware)
 
