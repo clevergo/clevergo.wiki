@@ -1,17 +1,34 @@
 #### Contents
 
-[Home](https://github.com/go-gem/gem/wiki/Home)
+- [Home](https://github.com/go-gem/gem/wiki/Home)
 
-[Server](https://github.com/go-gem/gem/wiki/Server)
+- [Server](https://github.com/go-gem/gem/wiki/Server)
 
-[Context](https://github.com/go-gem/gem/wiki/Context)
+- [Context](https://github.com/go-gem/gem/wiki/Context)
 
-[Logger](https://github.com/go-gem/gem/wiki/Logger)
+#### [Logger](https://github.com/go-gem/gem/wiki/Logger)
 
-[Router](https://github.com/go-gem/gem/wiki/Router)
+- [Custom logger](https://github.com/go-gem/gem/wiki/Logger#custom-logger)
 
-[Middleware](https://github.com/go-gem/gem/wiki/Middleware)
+#### [Router](https://github.com/go-gem/gem/wiki/Router)
 
-[Graceful shutdown and restart](https://github.com/go-gem/gem/wiki/Graceful-shutdown-and-restart)
+- [REST API](https://github.com/go-gem/gem/wiki/Router#rest-api)
 
-[Listen multiple ports at single process](https://github.com/go-gem/gem/wiki/Listen-multiple-ports-at-single-process)
+- [Parameter](https://github.com/go-gem/gem/wiki/Router#parameter)
+
+- [Static files](https://github.com/go-gem/gem/wiki/Router#static-files)
+
+
+#### [Middleware](https://github.com/go-gem/gem/wiki/Middleware)
+
+- [How to write a middleware](https://github.com/go-gem/gem/wiki/Middleware#how-to-write-a-middleware)
+
+- [Share data between middlewares](https://github.com/go-gem/gem/wiki/Middleware#share-data-between-middlewares)
+
+- [Compress middleware](https://github.com/go-gem/gem/wiki/Compress)
+
+#### Special Topics
+
+- [Graceful shutdown and restart](https://github.com/go-gem/gem/wiki/Graceful-shutdown-and-restart)
+
+- [Listen multiple ports at single process](https://github.com/go-gem/gem/wiki/Listen-multiple-ports-at-single-process)
