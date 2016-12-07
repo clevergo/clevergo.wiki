@@ -4,6 +4,8 @@
 
 [**Context**](https://github.com/go-gem/gem/wiki/Context)
 
+[**Handler**](https://github.com/go-gem/gem/wiki/Handler)
+
 [**Logger**](https://github.com/go-gem/gem/wiki/Logger)
 
 - [Custom logger](https://github.com/go-gem/gem/wiki/Logger#custom-logger)
@@ -29,6 +31,8 @@
 - [Compress middleware](https://github.com/go-gem/gem/wiki/Compress-middleware)
 
 - [Request body limit middleware](https://github.com/go-gem/gem/wiki/Request-body-limit-middleware)
+
+- [Basic auth middleware](https://github.com/go-gem/gem/wiki/Basic-auth-middleware)
 
 **Special Topics**
 
