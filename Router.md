@@ -13,12 +13,12 @@ router.GET("/", func(ctx *gem.Context) {
 })
 ```
 
-### REST APIs
+### REST API
 
 Examples: https://github.com/go-gem/examples/tree/master/router
 
 ```
-// REST APIs
+// REST API
 router.GET("/users", userList)
 router.GET("/users/:name", userInfo)
 router.POST("/users", userAdd)
