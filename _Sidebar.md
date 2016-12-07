@@ -25,7 +25,9 @@
 
 - [Share data between middlewares](https://github.com/go-gem/gem/wiki/Middleware#share-data-between-middlewares)
 
-- [Compress middleware](https://github.com/go-gem/gem/wiki/Compress)
+- [Compress middleware](https://github.com/go-gem/gem/wiki/Compress-middleware)
+
+- [Request body limit middleware](https://github.com/go-gem/gem/wiki/Request-body-limit-middleware)
 
 #### Special Topics
 
