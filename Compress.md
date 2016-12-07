@@ -1,4 +1,4 @@
-The compress middleware transparently compresses response body if the request contains 'gzip' or 'deflate' 'Accept-Encoding' header, see [`fasthttp.CompressHandlerLevel`](https://godoc.org/github.com/valyala/fasthttp#CompressHandlerLevel)
+The compress middleware transparently compresses response body if the request contains `gzip` or `deflate` in `Accept-Encoding` header, see [`fasthttp.CompressHandlerLevel`](https://godoc.org/github.com/valyala/fasthttp#CompressHandlerLevel)
 
 ## Usages
 Import middleware package
