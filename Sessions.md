@@ -6,6 +6,8 @@ Gem provides support for sessions, it rely on [sessions package](https://github.
 go get github.com/go-gem/sessions
 ```
 
+The usage of sessions package may be obtained in https://github.com/go-gem/sessions.
+
 ## Usage
 
 ```
@@ -16,7 +18,7 @@ import (
 )
 ```
 
-Create a [sessions store](https://godoc.org/github.com/go-gem/sessions#Store), the usage of sessions package may be obtained in https://github.com/go-gem/sessions.
+Create a [sessions store](https://godoc.org/github.com/go-gem/sessions#Store)
 
 ```
 store := sessions.NewCookieStore([]byte("something-very-secret"))
@@ -64,4 +66,6 @@ func handler(ctx *gem.Context) {
 }
 ```
 
-We also provides a simple example of sign in and sign out: https://github.com/go-gem/examples/tree/master/session
+We also provides a simple example of sign in and sign out: 
+
+https://github.com/go-gem/examples/tree/master/session
