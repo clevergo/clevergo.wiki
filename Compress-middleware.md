@@ -4,7 +4,10 @@ The compress middleware transparently compresses response body if the request co
 Import middleware package
 
 ```
-import "github.com/go-gem/gem/middleware"
+import (
+        "github.com/go-gem/gem"
+        "github.com/go-gem/gem/middleware"
+)
 ```
 
 Register compress middleware
