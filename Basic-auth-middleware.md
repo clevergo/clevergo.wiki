@@ -13,7 +13,7 @@ import (
 )
 ```
 
-define a validator
+define an validator
 
 ```
 func validator (username, password string) bool {
