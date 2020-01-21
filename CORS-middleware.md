@@ -1,1 +1,0 @@
-https://godoc.org/github.com/go-gem/gem/middleware#CORS
